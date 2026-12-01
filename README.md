@@ -125,7 +125,7 @@ var xVersion = 2.3;
 var origin = "origin_example";
 
 var postBody = {
-    "saveForFuture": True,
+    "saveForFuture": true,
     "amount": 10000,
     "title": "YOUR UNIQUE TITLE",
     "shortDescription": "shortDescription",
@@ -138,8 +138,8 @@ var postBody = {
             "ACH"
         ]
     },
-    "enablePremiumFinance": True,
-    "splits": None,
+    "enablePremiumFinance": true,
+    "splits": null,
     "additionalDetailsPreference": "NoAdditionalDetails"
 };
 
